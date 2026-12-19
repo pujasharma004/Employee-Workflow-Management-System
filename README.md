@@ -10,7 +10,6 @@ That helps organizations manage, route, prioritize, and track employee requests 
 - SLA deadline calculation and tracking
 - Role-based workflow for Employees, Agents, and Admins
 - Request status management
-- Analytics dashboard
 - RESTful APIs
 - JWT-based authentication
 - Email notifications for request updates
