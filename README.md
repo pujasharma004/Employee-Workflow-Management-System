@@ -21,9 +21,6 @@ That helps organizations manage, route, prioritize, and track employee requests 
 - FastAPI
 - PostgreSQL
 - SQLAlchemy
-- HTML5
-- CSS3
-- JavaScript
 - JWT
 - SMTP
 
